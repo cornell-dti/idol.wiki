@@ -5,4 +5,27 @@
 
 # Directory Map
 
-todo
+```
+.
+├── backend
+│   ├── data
+│   ├── resources
+│   ├── scripts
+│   └── src
+│       ├── DAO
+│       ├── Types
+│       ├── Firebase
+│       ├── APIs
+├── frontend
+│   ├── 
+│   └── 
+├── package.json
+├── .eslintignore
+├── .eslintrc.json
+├── .gitignore
+├── .prettierignore
+├── .prettierrc
+├── CODEOWNERS
+├── README.md
+└── yarn.lock
+```
