@@ -3,18 +3,18 @@ IDOL’s backend is built using TypeScript with works well with Firebase, where 
 We are currently using Google OAuth2 for user authentication.
 
 ## Folders 
-`data`
+`/data` - contains `run.ts` script and supporting files
 
-`resources`
+`/resources` - Firebase json
 
-`scripts`
+`/scripts` - contains `get-members.ts` script and supporting files
 
-`src`
+`/src` - backend source implementation with dao, api, firebase and types
 
 ## Scripts for Nova
-`data/run.ts`
+`data/run.ts` - to update member documents on Firebase using jsons from Nova server
 
-`scripts/get-members.ts`
+`scripts/get-members.ts` - gets the members' data from Firebase and saves as json files
 
 ## APIs
 Visit the [APIs](https://github.com/cornell-dti/idol/wiki/APIs) page to know more about IDOL's APIs.
